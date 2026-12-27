@@ -1,0 +1,2 @@
+import{bi as e,ok as t,yi as n}from"./index-B2srJ0_d.js";var r=r=>{let i=n(e.Extra,`MediaEditor`,!r.isOpen);return i?t(i,{...r}):void 0};export{r as t};
+//# sourceMappingURL=MediaEditor.async-B4oCou1D.js.map
